@@ -1,0 +1,12 @@
+Lost & Found content report: each case as a puzzle.
+
+  The Knitted Glove      OK    owner fits 3/3; red herrings: Rosa fits 1; blind guess refused: yes; reference player: 3 stars; hints only: solved in 7 hints
+  The Spectacles         OK    owner fits 3/3; red herrings: Odette fits 2, Albert fits 1; blind guess refused: yes; reference player: 3 stars; hints only: solved in 7 hints
+  The Teddy Bear         OK    owner fits 3/3; red herrings: Sam fits 1; blind guess refused: yes; reference player: 3 stars; hints only: solved in 7 hints
+  The Pocket Watch       OK    owner fits 3/3; red herrings: Hattie fits 1; blind guess refused: yes; reference player: 3 stars; hints only: solved in 7 hints
+  The Music Folder       OK    owner fits 3/3; red herrings: Priya fits 1; blind guess refused: yes; reference player: 3 stars; hints only: solved in 7 hints
+  The Muddy Boot         OK    owner fits 3/3; red herrings: Sam fits 1; blind guess refused: yes; reference player: 3 stars; hints only: solved in 7 hints
+  The Key Ring           OK    owner fits 3/3; red herrings: Priya fits 1, Sam fits 1; blind guess refused: yes; reference player: 3 stars; hints only: solved in 7 hints
+  The Old Photograph     OK    owner fits 3/3; red herrings: Albert fits 1; blind guess refused: yes; reference player: 3 stars; hints only: solved in 7 hints
+
+RESULT: every case is a fair puzzle: solvable with evidence, never by a blind guess

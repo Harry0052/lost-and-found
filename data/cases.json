@@ -1,0 +1,390 @@
+{
+ "_comment": "Eight authored cases. object: what it is and how it is drawn. details: the things to find on it, on its front or back (x, y from -1 to 1 across the drawn object); each gives a clue whose trait matches residents who have it. candidates: who could own it. required: fitting clues needed before an owner can be named (an owner always needs evidence). wrong: what a wrong guess teaches, per candidate. memory: the reunion vignette.",
+ "cases": [
+  {
+   "id": "c1",
+   "title": "The Knitted Glove",
+   "object": "glove",
+   "owner": "moretti",
+   "required": 2,
+   "found": "Left on the bench outside the bakery, still warm.",
+   "details": [
+    {
+     "id": "flour",
+     "side": "front",
+     "x": -0.15,
+     "y": -0.2,
+     "trait": "flour",
+     "short": "Flour in the seams",
+     "text": "White powder is caught deep in the knit. It smells of bread."
+    },
+    {
+     "id": "ticket",
+     "side": "back",
+     "x": 0.05,
+     "y": 0.35,
+     "trait": "early",
+     "short": "Ticket: 5:10 am",
+     "text": "A bus ticket is tucked in the cuff, stamped 5:10 in the morning."
+    },
+    {
+     "id": "tag",
+     "side": "back",
+     "x": -0.1,
+     "y": -0.35,
+     "trait": "initials_gm",
+     "short": "Stitched: G.M.",
+     "text": "Tiny initials are stitched inside the wrist: G.M."
+    }
+   ],
+   "candidates": [
+    "moretti",
+    "delgado",
+    "moss"
+   ],
+   "wrong": {
+    "delgado": "Rosa starts early too, but there's no flour on a bus. Look for initials.",
+    "moss": "Hattie would never get flour on her books. Turn the glove over."
+   },
+   "memory": "Gus pulls the glove on and laughs. \"My nonna knitted these. Forty years I've kneaded dough in them - she said warm hands make good bread.\" He presses a still-warm roll into your hand.",
+   "decoration": "bread_basket"
+  },
+  {
+   "id": "c2",
+   "title": "The Spectacles",
+   "object": "glasses",
+   "owner": "moss",
+   "required": 2,
+   "found": "Found folded on a bench in the park, next to a half-drunk flask.",
+   "details": [
+    {
+     "id": "lenses",
+     "side": "front",
+     "x": 0.0,
+     "y": 0.0,
+     "trait": "reading_glasses",
+     "short": "Strong reading lenses",
+     "text": "Hold them up: the lenses make small print huge. Reading glasses."
+    },
+    {
+     "id": "hair",
+     "side": "back",
+     "x": 0.55,
+     "y": 0.1,
+     "trait": "cat",
+     "short": "Cat hair on the cord",
+     "text": "Long ginger cat hairs are twisted round the neck cord."
+    },
+    {
+     "id": "stain",
+     "side": "back",
+     "x": -0.5,
+     "y": 0.25,
+     "trait": "tea",
+     "short": "A tea ring on the case",
+     "text": "The case has a brown ring on it, the shape of a mug. It smells of strong tea."
+    }
+   ],
+   "candidates": [
+    "moss",
+    "pemberton",
+    "grey"
+   ],
+   "wrong": {
+    "pemberton": "Odette reads with glasses and has a cat - but she only drinks lavender tisane. What else did you find?",
+    "grey": "Albert loves his tea, but he has no cat. Check the cord."
+   },
+   "memory": "Hattie puts them on and the whole world sharpens. \"I've been reading the large-print shelf for two days,\" she whispers. \"Marmalade knocked them off my lap in the park. Don't tell him I said so.\"",
+   "decoration": "book_stack"
+  },
+  {
+   "id": "c3",
+   "title": "The Teddy Bear",
+   "object": "bear",
+   "owner": "chen",
+   "required": 2,
+   "found": "Sitting on the steps of the school, a little damp.",
+   "details": [
+    {
+     "id": "scribble",
+     "side": "front",
+     "x": 0.3,
+     "y": 0.35,
+     "trait": "crayons",
+     "short": "Crayon on the tummy",
+     "text": "Someone has drawn a heart on its tummy in purple crayon."
+    },
+    {
+     "id": "ear",
+     "side": "front",
+     "x": -0.42,
+     "y": -0.62,
+     "trait": "dog",
+     "short": "A chewed ear",
+     "text": "One ear has been gently chewed. Small teeth: a puppy, probably."
+    },
+    {
+     "id": "label",
+     "side": "back",
+     "x": 0.0,
+     "y": 0.1,
+     "trait": "initials_lc",
+     "short": "Label: L.C.",
+     "text": "A name label is sewn on the back in careful letters: L.C."
+    }
+   ],
+   "candidates": [
+    "chen",
+    "kowalski",
+    "okafor"
+   ],
+   "wrong": {
+    "kowalski": "Sam's dog does chew things - but would Sam draw on a bear in crayon? Look at the back.",
+    "okafor": "Tom has no dog, and no crayons. Find the other clues."
+   },
+   "memory": "Lily grabs the bear with both arms and squeezes until its ears stick up. \"Captain Button!\" Biscuit the dog wags so hard his whole back half wags too. Lily makes you an honorary member of the Captain Button Club.",
+   "decoration": "small_bear"
+  },
+  {
+   "id": "c4",
+   "title": "The Pocket Watch",
+   "object": "watch",
+   "owner": "grey",
+   "required": 2,
+   "found": "Handed in by a bus driver. It still ticks.",
+   "details": [
+    {
+     "id": "engraving",
+     "side": "back",
+     "x": 0.0,
+     "y": 0.0,
+     "trait": "initials_ag",
+     "short": "Engraved: A.G.",
+     "text": "The back is engraved: 'A.G. - always yours - O.'"
+    },
+    {
+     "id": "stamp",
+     "side": "front",
+     "x": 0.35,
+     "y": 0.3,
+     "trait": "stamps",
+     "short": "A stamp in the lid",
+     "text": "A tiny old stamp is tucked inside the lid, kept flat and safe."
+    },
+    {
+     "id": "leaf",
+     "side": "front",
+     "x": -0.35,
+     "y": -0.2,
+     "trait": "tea",
+     "short": "Tea leaves in the hinge",
+     "text": "Dry tea leaves are caught in the hinge. Earl Grey, by the smell."
+    }
+   ],
+   "candidates": [
+    "grey",
+    "pemberton",
+    "moss"
+   ],
+   "wrong": {
+    "pemberton": "Odette's initials aren't A.G. - though she gave a funny little start when she saw the watch. Look again.",
+    "moss": "Hattie drinks plenty of tea - but her initials are H.M., and she has never collected a stamp. Read the engraving."
+   },
+   "memory": "Albert opens the watch and goes very quiet. \"It was a present. A long time ago. From someone I let get away.\" He closes it carefully. \"Thank you. I thought this was gone too.\"",
+   "decoration": "stamp_album"
+  },
+  {
+   "id": "c5",
+   "title": "The Music Folder",
+   "object": "folder",
+   "owner": "brandt",
+   "required": 2,
+   "found": "Left on the last bus of the night.",
+   "details": [
+    {
+     "id": "part",
+     "side": "front",
+     "x": -0.2,
+     "y": -0.25,
+     "trait": "violin",
+     "short": "A violin part",
+     "text": "Sheet music inside: 'Violin II'. Pencil fingering marks all over it."
+    },
+    {
+     "id": "schedule",
+     "side": "front",
+     "x": 0.35,
+     "y": 0.4,
+     "trait": "night",
+     "short": "Rehearsals at 10 pm",
+     "text": "A rehearsal schedule: every night, 10 pm until midnight."
+    },
+    {
+     "id": "card",
+     "side": "back",
+     "x": 0.0,
+     "y": 0.15,
+     "trait": "student",
+     "short": "A student card",
+     "text": "A music-school student card has slipped into the back pocket. The photo is blurred."
+    }
+   ],
+   "candidates": [
+    "brandt",
+    "pemberton",
+    "nair"
+   ],
+   "wrong": {
+    "pemberton": "Odette loves music - but she's a pianist, and she's asleep by nine. Read the music again.",
+    "nair": "Priya works nights, but she doesn't play the violin. Look inside."
+   },
+   "memory": "Felix hugs the folder. \"The concert's tomorrow and that's my only copy - with all my mistakes marked so I don't make them.\" He plays you four bars on an invisible violin. They are, somehow, very good.",
+   "decoration": "music_stand"
+  },
+  {
+   "id": "c6",
+   "title": "The Muddy Boot",
+   "object": "boot",
+   "owner": "okafor",
+   "required": 2,
+   "found": "Just one. Found by the rose beds.",
+   "details": [
+    {
+     "id": "mud",
+     "side": "front",
+     "x": 0.1,
+     "y": 0.45,
+     "trait": "soil",
+     "short": "Rich garden soil",
+     "text": "The mud is dark and crumbly - good garden soil, not road dirt."
+    },
+    {
+     "id": "size",
+     "side": "back",
+     "x": 0.0,
+     "y": 0.35,
+     "trait": "tall",
+     "short": "Size 13",
+     "text": "Inside the heel: size 13. Somebody very tall."
+    },
+    {
+     "id": "whistle",
+     "side": "front",
+     "x": -0.25,
+     "y": -0.35,
+     "trait": "whistle",
+     "short": "A whistle on the lace",
+     "text": "A little tin whistle is tied to the laces."
+    }
+   ],
+   "candidates": [
+    "okafor",
+    "kowalski",
+    "delgado"
+   ],
+   "wrong": {
+    "kowalski": "Sam is tall enough for these boots - but his smell of the sea, not good garden soil. Look at the mud.",
+    "delgado": "Rosa's feet are much smaller than this. Look inside the boot."
+   },
+   "memory": "Tom laughs a big slow laugh. \"I hopped home yesterday. The whole way.\" He blows the whistle and a robin lands on the rose bed. \"Works every time. I'll name a rose after you.\"",
+   "decoration": "potted_rose"
+  },
+  {
+   "id": "c7",
+   "title": "The Key Ring",
+   "object": "keys",
+   "owner": "delgado",
+   "required": 2,
+   "found": "Dropped at the bus stop on Bramble Lane.",
+   "details": [
+    {
+     "id": "depot",
+     "side": "front",
+     "x": -0.3,
+     "y": 0.2,
+     "trait": "keys",
+     "short": "A ring of work keys",
+     "text": "Eleven heavy keys. One is stamped DEPOT - ROUTE 7."
+    },
+    {
+     "id": "charm",
+     "side": "front",
+     "x": 0.35,
+     "y": -0.3,
+     "trait": "sunglasses",
+     "short": "A sunglasses charm",
+     "text": "A tiny charm shaped like a pair of sunglasses."
+    },
+    {
+     "id": "fob",
+     "side": "back",
+     "x": 0.0,
+     "y": 0.0,
+     "trait": "initials_rd",
+     "short": "Fob: R.D.",
+     "text": "The leather fob is stamped on the back: R.D."
+    }
+   ],
+   "candidates": [
+    "delgado",
+    "nair",
+    "kowalski"
+   ],
+   "wrong": {
+    "nair": "Priya has keys - but no bus to drive. Look for initials.",
+    "kowalski": "Sam has plenty of keys - but his are for the harbour shed, and he never wears sunglasses."
+   },
+   "memory": "Rosa jingles the keys and grins. \"Forty-two people would have been late for work without these.\" She tips her sunglasses down. \"Front seat on route 7 is yours for life.\"",
+   "decoration": "toy_bus"
+  },
+  {
+   "id": "c8",
+   "title": "The Old Photograph",
+   "object": "photo",
+   "owner": "pemberton",
+   "required": 3,
+   "found": "Slipped out of a library book of love poems.",
+   "details": [
+    {
+     "id": "scent",
+     "side": "front",
+     "x": -0.4,
+     "y": 0.4,
+     "trait": "lavender",
+     "short": "Smells of lavender",
+     "text": "The photograph smells faintly of lavender, as if it was kept in a drawer of it."
+    },
+    {
+     "id": "piano",
+     "side": "front",
+     "x": 0.2,
+     "y": -0.1,
+     "trait": "piano",
+     "short": "A girl at a piano",
+     "text": "A young woman sits at a piano at a summer fair, laughing at whoever holds the camera."
+    },
+    {
+     "id": "writing",
+     "side": "back",
+     "x": 0.0,
+     "y": 0.0,
+     "trait": "letters",
+     "short": "Inked: 'Always yours'",
+     "text": "On the back, in faded ink: 'O.P. and A.G., summer fair, 1968. Always yours.' Written by someone who writes a lot of letters."
+    }
+   ],
+   "candidates": [
+    "pemberton",
+    "moss",
+    "grey"
+   ],
+   "wrong": {
+    "moss": "The photo was in Hattie's library - but it isn't hers. Who smells of lavender?",
+    "grey": "A.G. is on the back - but A.G. was holding the camera. Who is at the piano?"
+   },
+   "memory": "Odette holds the photograph for a long time. \"Albert took this. Then the fair ended, and the summer ended, and we lost each other.\" She looks out of the window, across Bramble Lane, at a man with a pocket watch on a bench. \"Do you know, I think I'll go and say hello.\"",
+   "reveal": "Albert Grey, of the pocket watch, was the A.G. in the photograph. Odette crossed the lane to sit with him; they share a pot of tea every afternoon now.",
+   "decoration": "photo_frame"
+  }
+ ]
+}

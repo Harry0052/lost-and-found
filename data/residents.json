@@ -1,0 +1,253 @@
+{
+ "_comment": "The residents of Bramble Lane. traits: what a clue can match (a clue fits a resident who has its trait). look: how the portrait is drawn (skin, hair colour and style, extras).",
+ "residents": [
+  {
+   "id": "moretti",
+   "name": "Gus Moretti",
+   "role": "Baker, Moretti's Bakery",
+   "traits": [
+    "flour",
+    "early",
+    "initials_gm",
+    "mustache"
+   ],
+   "look": {
+    "skin": "C68E63",
+    "hair": "3A2A22",
+    "style": "short",
+    "extras": [
+     "mustache",
+     "apron"
+    ]
+   }
+  },
+  {
+   "id": "moss",
+   "name": "Hattie Moss",
+   "role": "Librarian",
+   "traits": [
+    "reading_glasses",
+    "cat",
+    "tea",
+    "books",
+    "initials_hm"
+   ],
+   "look": {
+    "skin": "F1C8A5",
+    "hair": "8C5A3C",
+    "style": "bun",
+    "extras": [
+     "glasses"
+    ]
+   }
+  },
+  {
+   "id": "pemberton",
+   "name": "Odette Pemberton",
+   "role": "Retired piano teacher",
+   "traits": [
+    "piano",
+    "music",
+    "lavender",
+    "reading_glasses",
+    "cat",
+    "initials_op",
+    "letters"
+   ],
+   "look": {
+    "skin": "EAC0A0",
+    "hair": "D9D4CC",
+    "style": "curly",
+    "extras": [
+     "glasses",
+     "pearls"
+    ]
+   }
+  },
+  {
+   "id": "chen",
+   "name": "Lily Chen",
+   "role": "Aged eight and a half",
+   "traits": [
+    "crayons",
+    "dog",
+    "child",
+    "initials_lc"
+   ],
+   "look": {
+    "skin": "F0CBA8",
+    "hair": "1F1A1A",
+    "style": "pigtails",
+    "extras": [
+     "bow"
+    ]
+   }
+  },
+  {
+   "id": "kowalski",
+   "name": "Sam Kowalski",
+   "role": "Harbour hand",
+   "traits": [
+    "sea",
+    "rope",
+    "early",
+    "dog",
+    "keys",
+    "initials_sk",
+    "tall"
+   ],
+   "look": {
+    "skin": "D9A47E",
+    "hair": "B5651D",
+    "style": "beanie",
+    "extras": [
+     "beard"
+    ]
+   }
+  },
+  {
+   "id": "okafor",
+   "name": "Tom Okafor",
+   "role": "Park gardener",
+   "traits": [
+    "soil",
+    "tall",
+    "whistle",
+    "gardener",
+    "initials_to"
+   ],
+   "look": {
+    "skin": "6B4430",
+    "hair": "1C1412",
+    "style": "short",
+    "extras": [
+     "cap"
+    ]
+   }
+  },
+  {
+   "id": "grey",
+   "name": "Albert Grey",
+   "role": "Keeps to himself, collects stamps",
+   "traits": [
+    "stamps",
+    "tea",
+    "letters",
+    "initials_ag",
+    "umbrella"
+   ],
+   "look": {
+    "skin": "E7BFA0",
+    "hair": "9A9A9A",
+    "style": "neat",
+    "extras": [
+     "cardigan",
+     "glasses"
+    ]
+   }
+  },
+  {
+   "id": "delgado",
+   "name": "Rosa Delgado",
+   "role": "Bus driver, route 7",
+   "traits": [
+    "early",
+    "keys",
+    "sunglasses",
+    "bus",
+    "initials_rd"
+   ],
+   "look": {
+    "skin": "C9926A",
+    "hair": "2B1D16",
+    "style": "long",
+    "extras": [
+     "sunglasses"
+    ]
+   }
+  },
+  {
+   "id": "nair",
+   "name": "Priya Nair",
+   "role": "Night-shift nurse",
+   "traits": [
+    "night",
+    "cat",
+    "keys",
+    "nurse",
+    "initials_pn"
+   ],
+   "look": {
+    "skin": "A8724F",
+    "hair": "151010",
+    "style": "ponytail",
+    "extras": [
+     "lanyard"
+    ]
+   }
+  },
+  {
+   "id": "brandt",
+   "name": "Felix Brandt",
+   "role": "Music student, violin",
+   "traits": [
+    "violin",
+    "music",
+    "night",
+    "student",
+    "initials_fb"
+   ],
+   "look": {
+    "skin": "F2D0B3",
+    "hair": "D8B25A",
+    "style": "messy",
+    "extras": [
+     "scarf"
+    ]
+   }
+  }
+ ],
+ "connections": {
+  "_comment": "Revealed in the journal when the case named here is solved.",
+  "c1": {
+   "a": "moretti",
+   "b": "delgado",
+   "text": "Gus saves Rosa a warm roll for the first bus every morning."
+  },
+  "c2": {
+   "a": "moss",
+   "b": "pemberton",
+   "text": "Hattie and Odette swap cat stories over the library counter every Tuesday."
+  },
+  "c3": {
+   "a": "chen",
+   "b": "kowalski",
+   "text": "Lily walks Sam's dog, Biscuit, after school."
+  },
+  "c4": {
+   "a": "grey",
+   "b": "moss",
+   "text": "Albert has borrowed the same book of love poems nine times."
+  },
+  "c5": {
+   "a": "brandt",
+   "b": "pemberton",
+   "text": "Felix practises on Odette's old piano when the music school is shut."
+  },
+  "c6": {
+   "a": "okafor",
+   "b": "chen",
+   "text": "Tom lets Lily name the new roses."
+  },
+  "c7": {
+   "a": "delgado",
+   "b": "nair",
+   "text": "Rosa drives Priya home after night shifts on her way to the depot."
+  },
+  "c8": {
+   "a": "pemberton",
+   "b": "grey",
+   "text": "Odette and Albert were sweethearts in 1968 - and lost each other at the summer fair."
+  }
+ }
+}

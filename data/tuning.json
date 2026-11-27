@@ -1,0 +1,80 @@
+{
+ "_comment": "Numbers not tied to one case.",
+ "stars": {
+  "best": 3,
+  "lowest": 1,
+  "free_hints": 1
+ },
+ "turn": {
+  "degrees_per_point": 0.9,
+  "face_threshold": 0.55
+ },
+ "skins": [
+  {
+   "id": "oak",
+   "name": "Oak desk",
+   "stars": 0
+  },
+  {
+   "id": "sage",
+   "name": "Sage painted desk",
+   "stars": 12
+  },
+  {
+   "id": "lamplight",
+   "name": "Lamplight desk",
+   "stars": 20
+  }
+ ],
+ "decorations": {
+  "bread_basket": "Bread basket",
+  "book_stack": "Stack of books",
+  "small_bear": "Captain Button's cousin",
+  "stamp_album": "Stamp album",
+  "music_stand": "Little music stand",
+  "potted_rose": "Potted rose",
+  "toy_bus": "Toy bus, route 7",
+  "photo_frame": "Photo frame"
+ },
+ "traits": {
+  "flour": "Smells of fresh bread",
+  "early": "Up before dawn",
+  "initials_gm": "Initials G.M.",
+  "mustache": "A fine moustache",
+  "reading_glasses": "Reads with glasses",
+  "cat": "Has a cat",
+  "tea": "Never without tea",
+  "books": "Surrounded by books",
+  "initials_hm": "Initials H.M.",
+  "piano": "Plays the piano",
+  "music": "Loves music",
+  "lavender": "Smells of lavender",
+  "initials_op": "Initials O.P.",
+  "crayons": "Always has crayons",
+  "dog": "Has a dog",
+  "child": "A child",
+  "initials_lc": "Initials L.C.",
+  "sea": "Works by the sea",
+  "rope": "Handy with rope",
+  "keys": "Carries a lot of keys",
+  "initials_sk": "Initials S.K.",
+  "soil": "Garden soil on the boots",
+  "tall": "Very tall",
+  "whistle": "Whistles for the birds",
+  "gardener": "A gardener",
+  "initials_to": "Initials T.O.",
+  "stamps": "Collects stamps",
+  "letters": "Writes letters",
+  "initials_ag": "Initials A.G.",
+  "umbrella": "Never without an umbrella",
+  "sunglasses": "Wears sunglasses",
+  "bus": "Drives a bus",
+  "initials_rd": "Initials R.D.",
+  "night": "Up all night",
+  "nurse": "A nurse",
+  "initials_pn": "Initials P.N.",
+  "violin": "Plays the violin",
+  "student": "A student",
+  "initials_fb": "Initials F.B."
+ }
+}
