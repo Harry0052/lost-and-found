@@ -1,5 +1,8 @@
 # Lost & Found
 
+**[Play it in your browser](https://harry0052.github.io/lost-and-found/)**: on a computer it runs inside a phone frame (use the mouse as a finger); on a phone it opens full screen. No install, nothing to sign up for.
+
+
 An original story-puzzle mobile game built with **Godot 4.7** and GDScript.
 
 You run the lost-and-found counter on Bramble Lane. Each case is one lost
@@ -118,6 +121,19 @@ godot --headless --path . --script res://tools/case_report.gd
 ```
 
 - Sound is rendered by `tools/make_audio.py`; icons by `tools/make_icons.gd`.
+
+## Browser preview
+
+The playable page linked at the top is the game's real web export (Godot,
+single-threaded, so it runs on plain static hosting) inside a phone-frame page.
+It lives on the `gh-pages` branch and is served by GitHub Pages. To rebuild it:
+
+```bash
+tools/make_web_preview.sh /tmp/preview
+```
+
+Then commit the contents of that folder to `gh-pages`. Progress in the browser
+is saved in the browser's own storage.
 
 ## Credits and licences
 
